@@ -31,7 +31,7 @@ O sistema permite consultar e administrar um estoque de uniformes, registrando p
 2. Clone este repositório:
 
    ```bash
-   git clone https://github.com/SEU-USUARIO/estoque-uniformes.git
+   git clone https://github.com/erykamarcal/estoque-uniformes.git
    ```
 
 3. Acesse a pasta do projeto:
